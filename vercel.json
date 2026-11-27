@@ -1,7 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
-  "installCommand": "pnpm install --filter @workspace/kingston-cuts...",
-  "buildCommand": "pnpm --filter @workspace/kingston-cuts run build",
-  "outputDirectory": "dist/public"
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
 }
